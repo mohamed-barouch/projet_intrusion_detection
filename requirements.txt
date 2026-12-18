@@ -1,0 +1,7 @@
+pandas>=2.2.3,<3.0.0
+SQLAlchemy>=2.0.58,<2.1.0
+streamlit==1.68.0
+PyMySQL==1.2.4
+cryptography==51.0.1
+urllib3>=2.2.0,<3.0.0
+numpy>=1.26.4,<2.0.0
